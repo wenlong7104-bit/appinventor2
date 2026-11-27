@@ -1,0 +1,14 @@
+[
+  {
+    "id": "week1-counter",
+    "title": "第 1 週：計數器（範例）",
+    "file": "projects/week1-counter.aia",
+    "desc": "練習變數、按鈕事件與如果判斷"
+  },
+  {
+    "id": "week2-paint",
+    "title": "第 2 週：小畫家＋彈跳球（範例）",
+    "file": "projects/week2-paint.aia",
+    "desc": "練習畫布、球的移動與碰撞"
+  }
+]
